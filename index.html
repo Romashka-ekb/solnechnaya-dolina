@@ -27,11 +27,11 @@ header{position:relative;overflow:hidden;
 h1{font-size:40px;color:#2E5B1F;letter-spacing:.5px;text-shadow:0 2px 0 rgba(255,255,255,.7)}
 .sub{margin-top:6px;color:#5A4A2E;font-style:italic;font-size:17px}
 .chips{margin-top:16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.chip{background:rgba(255,255,255,.72);border:1px solid rgba(122,74,18,.25);color:#6B4423;
+.chip{background:rgba(255,255,255,.85);border:1px solid rgba(90,74,46,.25);color:#5A4A2E;
   border-radius:999px;padding:5px 14px;font-size:14px;font-family:Arial,Helvetica,sans-serif}
 nav{margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-nav a{font-family:Arial,Helvetica,sans-serif;font-size:16px;text-decoration:none;color:#4A2E0E;
-  background:rgba(255,255,255,.82);padding:9px 18px;border-radius:999px;border:1px solid rgba(122,74,18,.22);
+nav a{font-family:Arial,Helvetica,sans-serif;font-size:16px;text-decoration:none;color:#2E5B1F;
+  background:rgba(255,255,255,.85);padding:9px 18px;border-radius:999px;border:1px solid rgba(90,74,46,.22);
   transition:.2s}
 nav a:hover{background:#fff;transform:translateY(-2px)}
 
@@ -108,25 +108,25 @@ footer{margin-top:50px;background:var(--ink);color:#BFD3E2;padding:26px 0;text-a
 
   <div class="scene">
     <svg class="sun" viewBox="0 0 110 110">
-      <g class="rays" stroke="#B35C1F" stroke-width="4" stroke-linecap="round">
+      <g class="rays" stroke="#F5A623" stroke-width="4" stroke-linecap="round">
         <line x1="55" y1="2" x2="55" y2="16"/><line x1="55" y1="94" x2="55" y2="108"/>
         <line x1="2" y1="55" x2="16" y2="55"/><line x1="94" y1="55" x2="108" y2="55"/>
         <line x1="19" y1="19" x2="29" y2="29"/><line x1="81" y1="81" x2="91" y2="91"/>
         <line x1="19" y1="91" x2="29" y2="81"/><line x1="81" y1="29" x2="91" y2="19"/>
       </g>
-      <circle cx="55" cy="55" r="30" fill="#FFB03A" stroke="#B35C1F" stroke-width="3"/>
-      <circle cx="55" cy="55" r="20" fill="#FFD36B"/>
+      <circle cx="55" cy="55" r="30" fill="#F5A623"/>
+      <circle cx="55" cy="55" r="20" fill="#FFC94D"/>
     </svg>
 
     <svg class="city" viewBox="0 0 1000 150" preserveAspectRatio="none">
-      <g fill="#8A5A2B" opacity=".45">
+      <g fill="#7FA8C9" opacity=".55">
         <rect x="40" y="70" width="70" height="80"/><rect x="130" y="50" width="55" height="100"/>
         <rect x="210" y="85" width="80" height="65"/><rect x="330" y="60" width="60" height="90"/>
         <rect x="430" y="90" width="75" height="60"/><rect x="620" y="70" width="65" height="80"/>
         <rect x="710" y="55" width="58" height="95"/><rect x="800" y="85" width="72" height="65"/>
         <rect x="900" y="65" width="60" height="85"/>
       </g>
-      <g fill="#FFFFFF" opacity=".55">
+      <g fill="#6B93B4">
         <rect x="50" y="80" width="8" height="8"/><rect x="66" y="80" width="8" height="8"/>
         <rect x="140" y="62" width="8" height="8"/><rect x="156" y="62" width="8" height="8"/>
         <rect x="345" y="72" width="8" height="8"/><rect x="361" y="72" width="8" height="8"/>
@@ -136,12 +136,12 @@ footer{margin-top:50px;background:var(--ink);color:#BFD3E2;padding:26px 0;text-a
 
     <!-- кран слева, чтобы телефонная строка не мешала -->
     <svg class="crane" viewBox="0 0 170 130">
-      <g stroke="#6B4423" stroke-width="5" fill="none" stroke-linecap="round">
+      <g stroke="#C97B3A" stroke-width="5" fill="none" stroke-linecap="round">
         <line x1="40" y1="126" x2="40" y2="20"/>
         <line x1="10" y1="20" x2="120" y2="20"/>
         <line x1="40" y1="20" x2="10" y2="40"/><line x1="40" y1="20" x2="70" y2="8"/>
         <line x1="100" y1="20" x2="100" y2="58"/>
-        <rect x="88" y="58" width="24" height="20" fill="#6B4423"/>
+        <rect x="88" y="58" width="24" height="20" fill="#C97B3A"/>
         <line x1="10" y1="126" x2="40" y2="100"/><line x1="70" y1="126" x2="40" y2="100"/>
       </g>
     </svg>
@@ -233,6 +233,7 @@ footer{margin-top:50px;background:var(--ink);color:#BFD3E2;padding:26px 0;text-a
       <a href="#news">Новости</a>
       <a href="#docs">Документы</a>
       <a href="#contacts">Контакты</a>
+      <a href="#gardeners">Садоводам</a>
       <a href="#form">Написать нам</a>
     </nav>
   </div>
@@ -313,6 +314,21 @@ footer{margin-top:50px;background:var(--ink);color:#BFD3E2;padding:26px 0;text-a
       <iframe src="https://yandex.ru/map-widget/v1/?text=%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3%20%D0%A1%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D1%80%D0%B0%D0%B9%D0%BE%D0%BD&z=13" loading="lazy" title="Карта солнечного микрорайона"></iframe>
       <p style="font-size:14px;color:var(--muted);margin-top:10px">На карте отмечен солнечный микрорайон. Когда уточним границы участков — поставим точную метку товарищества.</p>
     </div>
+  </section>
+
+    <section id="gardeners">
+    <h2 class="sec">🌱 Садоводам</h2>
+    <p>Готовим для членов товарищества <b>личные кабинеты</b>: у каждого из 124 участков будет своя учётная запись с информацией о взносах, объявлениями правления и прямой перепиской с председателем. Регистрация — с проверкой: председатель подтверждает, что участок действительно ваш, поэтому чужие заявки в кабинеты не попадут.</p>
+    <p>Оставьте предзапись сейчас — когда кабинеты заработают, мы пригласим вас на регистрацию по вашим данным. В форме нужно указать ФИО, номер участка и телефон для связи.</p>
+    <form onsubmit="event.preventDefault();document.getElementById('okmsg2').style.display='block';">
+      <input type="text" placeholder="ФИО" required>
+      <input type="text" placeholder="Номер участка" required>
+      <input type="text" placeholder="Телефон" required>
+      <textarea placeholder="Комментарий (необязательно) — например, удобное время для связи"></textarea>
+      <button type="submit">Записаться на регистрацию</button>
+      <p id="okmsg2" style="display:none;margin-top:12px;color:#1F7A66;font-weight:bold">Заявка принята! Когда личные кабинеты заработают, свяжемся с вами по указанному телефону.</p>
+      <p class="form-note">Пока форма демонстрационная: записи пока никуда не отправляются. После подключения сервиса приёма заявок они будут попадать напрямую председателю.</p>
+    </form>
   </section>
 
   <section id="form">
